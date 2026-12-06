@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | S&B Lawn Systems",
   },
   description:
-    "Lawn Stryper® striping systems attach to most 20\"–30\" walk-behind mowers in 15 minutes. Mow and stripe in one pass. Made in Milwaukee, WI.",
+    "Lawn Stryper® striping systems attach to most 20\"–30\" walk-behind mowers in 15 minutes. Mow and stripe in one pass.",
   openGraph: { siteName: "S&B Lawn Systems", type: "website" },
 };
 

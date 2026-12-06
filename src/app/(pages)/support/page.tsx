@@ -56,7 +56,7 @@ export default function SupportPage() {
           </section>
           <aside className="h-fit rounded-2xl bg-charcoal p-6 text-white" id="manuals">
             <h2 className="font-display text-2xl font-bold uppercase">Still stuck?</h2>
-            <p className="mt-2 text-sm text-white/75">Call or email and a real person in Milwaukee will help.</p>
+            <p className="mt-2 text-sm text-white/75">Call or email and a real person on our team will help.</p>
             <p className="mt-4 font-semibold">{contact.phone}</p>
             <p className="text-sm text-white/75">{contact.email}</p>
             <div className="mt-5">

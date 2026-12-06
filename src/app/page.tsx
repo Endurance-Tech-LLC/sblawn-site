@@ -83,9 +83,9 @@ export default async function Home() {
           />
           <div className="absolute right-2 top-0 grid size-28 rotate-12 place-items-center rounded-full bg-white text-center shadow-xl ring-4 ring-turf sm:right-8 sm:size-32">
             <p className="font-display text-sm font-bold uppercase leading-tight text-charcoal">
-              Assembled in
-              <span className="block text-2xl font-extrabold text-turf-800">Milwaukee</span>
-              Wisconsin
+              Fits
+              <span className="block text-2xl font-extrabold text-turf-800">40+</span>
+              mower brands
             </p>
           </div>
         </div>
@@ -216,7 +216,7 @@ export default async function Home() {
             <ul className="mt-6 space-y-3 text-white/85">
               <li>✓ Works with gas and battery mowers</li>
               <li>✓ Keep your bagger on — or take it off</li>
-              <li>✓ Assembled in Milwaukee, WI</li>
+              <li>✓ Installs in about 15 minutes</li>
               <li>✓ Ships UPS Ground in 1–2 business days</li>
             </ul>
             <div className="mt-8">
