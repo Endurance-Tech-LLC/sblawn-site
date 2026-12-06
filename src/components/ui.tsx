@@ -74,3 +74,14 @@ export function ButtonLink({
     </Link>
   );
 }
+
+/** Dashed note marking content that still has to be migrated from the current WordPress site. */
+export function Placeholder({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+  return (
+    <div
+      className={`rounded-xl border border-dashed border-charcoal/30 bg-mist p-5 text-base text-charcoal/70 ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
