@@ -1,8 +1,16 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+
 /**
  * Reading-progress bar under the header: a little mower drives across and
  * leaves freshly striped grass behind it. Driven by --scroll-progress.
+ * Home page only; other pages keep the header plain.
  */
 export function MowProgress() {
+  const pathname = usePathname();
+  if (pathname !== "/") return null;
+
   return (
     <div aria-hidden className="relative h-2 bg-turf-800/25">
       <div

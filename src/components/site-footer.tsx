@@ -40,7 +40,7 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <p className="font-display text-3xl font-semibold uppercase">Stripe on!</p>
           <p className="mt-3 max-w-sm text-sm text-white/70">
-            S&amp;B Lawn Systems makes Lawn Stryper® striping systems in {contact.city}. Transform your lawn with crisp,
+            S&amp;B Lawn Systems makes Lawn Stryper® striping systems. Transform your lawn with crisp,
             professional stripes.
           </p>
           <div className="mt-5 space-y-1 text-sm">

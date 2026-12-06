@@ -98,7 +98,7 @@ export const products: Product[] = [
     category: "striping-systems",
     priceCents: 29495,
     featured: true,
-    badges: ["Full steel", "Made in Milwaukee"],
+    badges: ["Full steel", "Premium"],
     images: [
       `${WP}/2024/05/GCPro21_1.jpg`,
       `${WP}/2024/05/GCPro21_2.jpg`,
@@ -110,7 +110,6 @@ export const products: Product[] = [
       "Premium full-steel striping system for 20\"–22\" gas and battery walk-behind mowers, built for pro-grade homeowners.",
     description: [
       "The GC Pro 21 is our premium system for pro-grade consumers and lawn enthusiasts. It pairs the Generation 3 grooved roller with a full steel frame, a steel ball-joint hitch and an adjustable brush.",
-      "Assembled in Milwaukee, WI, using American steel.",
     ],
     features: [
       "Grooved roller with integrated bearings and axles",
@@ -134,7 +133,6 @@ export const products: Product[] = [
       "Roller fill": "12–16 lbs dry sand (not included)",
       Assembly: "~15 minutes",
       Warranty: "30-day manufacturer defect",
-      "Built in": "Milwaukee, WI — American steel",
       "Not compatible": "Skil, Worx, Stihl RM 655 and RM 756",
     },
     options: [mowerTypeOption],
